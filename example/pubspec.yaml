@@ -1,0 +1,21 @@
+name: jbh_bottom_nav_magnifier_example
+description: Example app for jbh_bottom_nav_magnifier
+publish_to: "none"
+
+environment:
+  sdk: ^3.8.1
+  flutter: ">=3.3.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  jbh_bottom_nav_magnifier:
+    path: ../
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true

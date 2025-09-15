@@ -1,0 +1,29 @@
+name: jbh_bottom_nav_magnifier
+description: "Long-press lens and callout bubble for BottomNavigationBar with customizable shape, colors, and animations."
+version: 1.0.0
+homepage: https://github.com/justBeHonest/jbh_bottom_nav_magnifier
+repository: https://github.com/justBeHonest/jbh_bottom_nav_magnifier
+issue_tracker: https://github.com/justBeHonest/jbh_bottom_nav_magnifier/issues
+documentation: https://github.com/justBeHonest/jbh_bottom_nav_magnifier#readme
+
+environment:
+  sdk: ^3.8.1
+  flutter: ">=3.3.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+topics:
+  - bottom-navigation
+  - animation
+  - user-interface
+  - widget
+  - navigation
+
+flutter: {}
